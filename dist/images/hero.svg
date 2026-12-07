@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Стоматологический кабинет">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8F1FF"/>
+      <stop offset="1" stop-color="#F5F8FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/>
+  <rect x="60" y="80" width="260" height="380" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <line x1="190" y1="80" x2="190" y2="460" stroke="#E2E8F0" stroke-width="4"/>
+  <rect x="520" y="110" width="200" height="60" rx="12" fill="#2563EB" opacity="0.9"/>
+  <rect x="0" y="780" width="800" height="220" fill="#FFFFFF"/>
+  <line x1="0" y1="780" x2="800" y2="780" stroke="#E2E8F0" stroke-width="4"/>
+  <!-- Лампа -->
+  <line x1="400" y1="0" x2="400" y2="170" stroke="#102A43" stroke-width="6"/>
+  <path d="M320 230 Q400 150 480 230 Z" fill="#102A43"/>
+  <circle cx="400" cy="250" r="34" fill="#FFFFFF" stroke="#102A43" stroke-width="6"/>
+  <!-- Кресло -->
+  <path d="M250 640 Q260 600 300 600 L520 600 Q560 600 570 640 L590 780 L230 780 Z" fill="#102A43"/>
+  <rect x="330" y="740" width="150" height="50" rx="12" fill="#1E3A5F"/>
+  <path d="M520 600 L600 430 L640 440 L575 600 Z" fill="#102A43"/>
+  <!-- Зуб -->
+  <path d="M400 330 C330 310 275 330 265 410 C255 480 285 550 305 630 C320 690 335 770 375 770 C400 770 400 690 405 650 C410 690 410 770 435 770 C475 770 490 690 505 630 C525 550 555 480 545 410 C535 330 470 310 400 330 Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M320 400 C330 370 350 360 370 362" fill="none" stroke="#E8F1FF" stroke-width="14" stroke-linecap="round"/>
+  <!-- Стойка -->
+  <rect x="120" y="560" width="30" height="220" rx="8" fill="#64748B"/>
+  <rect x="60" y="770" width="150" height="16" rx="8" fill="#64748B"/>
+</svg>
